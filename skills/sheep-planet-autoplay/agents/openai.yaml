@@ -1,0 +1,4 @@
+interface:
+  display_name: "羊了个羊：星球"
+  short_description: "后台接手每日关卡，复盘底槽和暗堆识别，验证速度与首通表现"
+  default_prompt: "用 $sheep-planet-autoplay 接手今天的每日一关，先只读核对，再后台打到通关，保留奖励选择。"
